@@ -1,0 +1,541 @@
+;Beijing Subway;北京地铁
+#
+:Capital Airport Express;首都机场线[1]:#A192B2
+Dongzhimen;东直门
+Sanyuanqiao;三元桥
+Terminal 3;3号航站楼
+Terminal 2;2号航站楼
+#
+:Changping Line;昌平线:#D986BA
+Changping Xishankou;昌平西山口
+Ming Tombs;十三陵景区
+Changping;昌平
+Changping Dongguan;昌平东关
+Beishaowa;北邵洼
+Nanshao;南邵
+Shahe Univ. Park;沙河高教园
+Shahe;沙河
+Gonghuacheng;巩华城
+Zhuxinzhuang;朱辛庄
+Life Science Park;生命科学园
+Xi'erqi;西二旗
+Qinghe railway station;清河站
+Qinghe Xiaoyingqiao;清河小营桥
+Xuezhiyuan;学知园
+Liudaokou;六道口
+Xueyuanqiao;学院桥
+Xitucheng;西土城
+#
+:Daxing Airport Express;大兴机场线:#0049A5
+Caoqiao;草桥
+Daxing Xincheng;大兴新城
+Daxing Airport;大兴机场
+#
+:Fangshan Line;房山线:#D86018
+Dongguantounan;东管头南
+Capital Univ. of Economics & Business;首经贸
+Huaxiang Dongqiao;花乡东桥
+Baipenyao;白盆窑
+Guogongzhuang;郭公庄
+Dabaotai;大葆台
+Daotian;稻田
+Changyang;长阳
+Libafang;篱笆房
+Guangyangcheng;广阳城
+Liangxiang Univ. Town North;良乡大学城北
+Liangxiang Univ. Town;良乡大学城
+Liangxiang Univ. Town West;良乡大学城西
+Liangxiang Nanguan;良乡南关
+Suzhuang;苏庄
+Yancundong;阎村东
+#
+:Line 1 and Batong Line;1号线 八通线:#A4343A
+Pingguoyuan;苹果园
+Gucheng;古城
+Bajiao Amusement Park;八角游乐园
+Babaoshan;八宝山
+Yuquan Lu;玉泉路
+Wukesong;五棵松
+Wanshou Lu;万寿路
+Gongzhufen;公主坟
+Military Museum;军事博物馆
+Muxidi;木樨地
+Nanlishi Lu;南礼士路
+Fuxingmen;复兴门
+Xidan;西单
+Tian'anmenxi;天安门西
+Tian'anmendong;天安门东
+Wangfujing;王府井
+Dongdan;东单
+Jianguomen;建国门
+Yong'anli;永安里
+Guomao;国贸
+Dawang Lu;大望路
+Sihui;四惠
+Sihuidong;四惠东
+Gaobeidian;高碑店
+Communication Univ. of China;传媒大学
+Shuangqiao;双桥
+Guaanzhuang;管庄
+Baliqiao;八里桥
+Tongzhou Beiyuan;通州北苑
+Guoyuan;果园
+Jiukeshu;九棵树
+Liyuan;梨园
+Linheli;临河里
+Tuqiao;土桥
+Huazhuang;花庄
+Universal Resort;环球度假区
+#
+:Line 10;10号线:#0092BC
+Bagou;巴沟
+Suzhou Jie;苏州街
+Haidian Huangzhuang;海淀黄庄
+Zhichunli;知春里
+Zhichun Lu;知春路
+Xitucheng;西土城
+Mudanyuan;牡丹园
+Jiandemen;健德门
+Beitucheng;北土城
+Anzhenmen;安贞门
+Huixin Xijie Nankou;惠新西街南口
+Shaoyaoju;芍药居
+Taiyanggong;太阳宫
+Sanyuanqiao;三元桥
+Liangmaqiao;亮马桥
+Agricultural Exhibition Center;农业展览馆
+Tuanjiehu;团结湖
+Hujialou;呼家楼
+Jintai Xizhao;金台夕照
+Guomao;国贸
+Shuangjing;双井
+Jingsong;劲松
+Panjiayuan;潘家园
+Shilihe;十里河
+Fenzhongsi;分钟寺
+Chengshousi;成寿寺
+Songjiazhuang;宋家庄
+Shiliuzhuang;石榴庄
+Dahongmen;大红门
+Jiaomendong;角门东
+Jiaomenxi;角门西
+Caoqiao;草桥
+Jijiamiao;纪家庙
+Capital Univ. of Economics & Business;首经贸
+Fengtai railway station;丰台站
+Niwa;泥洼
+Xiju;西局
+Liuliqiao;六里桥
+Lianhuaqiao;莲花桥
+Gongzhufen;公主坟
+Xidiaoyutai;西钓鱼台
+Cishousi;慈寿寺
+Chedaogou;车道沟
+Changchun Qiao;长春桥
+Huoqiying;火器营
+#
+:Line 11;11号线:#FF8674
+Moshikou;模式口
+Jin'anqiao;金安桥
+Beixin'an;北辛安
+Xinshougang;新首钢
+#
+:Line 13;13号线:#F4DA40
+Xizhimen;西直门
+Dazhong Si;大钟寺
+Zhichun Lu;知春路
+Wudaokou;五道口
+Shangdi;上地
+Qinghe railway station;清河站
+Xi'erqi;西二旗
+Longze;龙泽
+Huilongguan;回龙观
+Huoying;霍营
+Lishuiqiao;立水桥
+Beiyuan;北苑
+Wangjingxi;望京西
+Shaoyaoju;芍药居
+Guangximen;光熙门
+Liufang;柳芳
+Dongzhimen;东直门
+#
+:Line 14;14号线:#CA9A8E
+Zhangguozhuang;张郭庄
+Garden Expo Park;园博园
+Dawayao;大瓦窑
+Guozhuangzi;郭庄子
+Dajing;大井
+Qilizhuang;七里庄
+Xiju;西局
+Dongguantou;东管头
+Lize Shangwuqu;丽泽商务区
+Caihuying;菜户营
+Xitieying;西铁营
+Jingfengmen;景风门
+Beijing South railway station;北京南站
+Yongdingmenwai;永定门外
+Jingtai;景泰
+Puhuangyu;蒲黄榆
+Fangzhuang;方庄
+Shilihe;十里河
+Beijing Univ. of Tech. West Gate;北工大西门
+Pingleyuan;平乐园
+Jiulongshan;九龙山
+Dawang Lu;大望路
+Jintai Lu;金台路
+Chaoyang Park;朝阳公园
+Zaoying;枣营
+Dongfeng Beiqiao;东风北桥
+Jiangtai;将台
+Wangjingnan;望京南
+Futong;阜通
+Wangjing;望京
+Donghuqu;东湖渠
+Laiguangying;来广营
+Shangezhuang;善各庄
+#
+:Line 15;15号线:#653279
+Qinghua Donglu Xikou;清华东路西口
+Liudaokou;六道口
+Beishatan;北沙滩
+Olympic Park;奥林匹克公园
+Anli Lu;安立路
+Datunludong;大屯路东
+Guanzhuang;关庄
+Wangjingxi;望京西
+Wangjing;望京
+Wangjingdong;望京东
+Cuigezhuang;崔各庄
+Maquanying;马泉营
+Sunhe;孙河
+China Int'l Exhibition Center;国展
+Hualikan;花梨坎
+Houshayu;后沙峪
+Nanfaxin;南法信
+Shimen;石门
+Shunyi;顺义
+Fengbo;俸伯
+#
+:Line 16;16号线:#6BA539
+Bei'anhe;北安河
+Wenyang Lu;温阳路
+Daoxianghu Lu;稻香湖路
+Tundian;屯佃
+Yongfeng;永丰
+Yongfengnan;永丰南
+Xibeiwang;西北旺
+Malianwa;马连洼
+Nongda Nanlu;农大南路
+Xiyuan;西苑
+Wanquanheqiao;万泉河桥
+Suzhou Jie;苏州街
+Suzhou Qiao;苏州桥
+Wanshousi;万寿寺
+National Library;国家图书馆
+Erligou;二里沟
+Ganjiakou;甘家口
+Yuyuantan Dongmen (Yuyuantan Park East Gate);玉渊潭东门
+Muxidi;木樨地
+Daguanying;达官营
+Honglian Nanlu;红莲南路
+Dongguantounan;东管头南
+Fengtai railway station;丰台站
+Fengtai Nanlu;丰台南路
+Fufengqiao;富丰桥
+Kandan;看丹
+Yushuzhuang;榆树庄
+Hongtaizhuang;洪泰庄
+Wanpingcheng;宛平城
+#
+:Line 17;17号线:#00ABAB
+Future Science City North;未来科学城北
+Future Science City;未来科学城
+Tiantongyuandong;天通苑东
+Qingheying;清河营
+Hongjunying;红军营
+Taiyanggong;太阳宫
+Xibahe;西坝河
+Zuojiazhuang;左家庄
+Workers' Stadium;工人体育场
+Shilihe;十里河
+Zhoujiazhuang;周家庄
+Shibalidian;十八里店
+Beishenshu;北神树
+Ciqubei;次渠北
+Ciqu;次渠
+Jiahuihu;嘉会湖[41]
+#
+:Line 19;19号线:#D3A3C9
+Mudanyuan;牡丹园
+Beitaipingzhuang;北太平庄
+Jishuitan;积水潭
+Ping'anli;平安里
+Taipingqiao;太平桥
+Niujie;牛街
+Jingfengmen;景风门
+Caoqiao;草桥
+Xinfadi;新发地
+Xingong;新宫
+#
+:Line 2;2号线:#004B87
+Xizhimen;西直门
+Chegongzhuang;车公庄
+Fuchengmen;阜成门
+Fuxingmen;复兴门
+Changchun Jie;长椿街
+Xuanwumen;宣武门
+Hepingmen;和平门
+Qianmen;前门
+Chongwenmen;崇文门
+Beijing railway station;北京站
+Jianguomen;建国门
+Chaoyangmen;朝阳门
+Dongsi Shitiao;东四十条
+Dongzhimen;东直门
+Yonghegong Lama Temple;雍和宫
+Andingmen;安定门
+Gulou Dajie;鼓楼大街
+Jishuitan;积水潭
+#
+:Line 4;4号线 大兴线:#008C95
+Anheqiaobei;安河桥北
+Beigongmen;北宫门
+Xiyuan;西苑
+Yuanmingyuan Park;圆明园
+Peking Univ. East Gate;北京大学东门
+Zhongguancun;中关村
+Haidian Huangzhuang;海淀黄庄
+Renmin Daxue (Renmin Univ.);人民大学
+Weigongcun;魏公村
+National Library;国家图书馆
+Beijing Zoo;动物园
+Xizhimen;西直门
+Xinjiekou;新街口
+Ping'anli;平安里
+Xisi;西四
+Lingjing Hutong;灵境胡同
+Xidan;西单
+Xuanwumen;宣武门
+Caishikou;菜市口
+Taoranting;陶然亭
+Beijing South railway station;北京南站
+Majiapu;马家堡
+Jiaomenxi;角门西
+Gongyi Xiqiao;公益西桥
+Xingong;新宫
+Xihongmen;西红门
+Gaomidianbei;高米店北
+Gaomidiannan;高米店南
+Zaoyuan;枣园
+Qingyuan Lu;清源路
+Huangcun Xidajie;黄村西大街
+Huangcun railway station;黄村火车站
+Yihezhuang;义和庄
+Biomedical Base;生物医药基地
+Tiangongyuan;天宫院
+#
+:Line 5;5号线:#AA0061
+Songjiazhuang;宋家庄
+Liujiayao;刘家窑
+Puhuangyu;蒲黄榆
+Temple of Heaven East Gate;天坛东门
+Ciqikou;磁器口
+Chongwenmen;崇文门
+Dongdan;东单
+Dengshikou;灯市口
+Dongsi;东四
+Zhangzizhong Lu;张自忠路
+Beixinqiao;北新桥
+Yonghegong Lama Temple;雍和宫
+Hepingli Beijie;和平里北街
+Heping Xiqiao;和平西桥
+Huixin Xijie Nankou;惠新西街南口
+Huixin Xijie Beikou;惠新西街北口
+Datunludong;大屯路东
+Beiyuanlubei;北苑路北
+Lishuiqiaonan;立水桥南
+Lishuiqiao;立水桥
+Tiantongyuannan;天通苑南
+Tiantongyuan;天通苑
+xins;天通苑北
+#
+:Line 6;6号线:#B58500
+Jin'anqiao;金安桥
+Pingguoyuan;苹果园
+Yangzhuang;杨庄
+Xihuangcun;西黄村
+Liaogongzhuang;廖公庄
+Tiancun;田村
+Haidian Wuluju;海淀五路居
+Cishousi;慈寿寺
+Huayuanqiao;花园桥
+Baishiqiaonan;白石桥南
+Erligou;二里沟
+Chegongzhuangxi;车公庄西
+Chegongzhuang;车公庄
+Ping'anli;平安里
+Beihaibei;北海北
+Nanluogu Xiang;南锣鼓巷
+Dongsi;东四
+Chaoyangmen;朝阳门
+Dongdaqiao;东大桥
+Hujialou;呼家楼
+Jintai Lu;金台路
+Shilipu;十里堡
+Qingnian Lu;青年路
+Dalianpo;褡裢坡
+Huangqu;黄渠
+Changying;常营
+Caofang;草房
+Wuzi Xueyuan Lu;物资学院路
+Tongzhou Beiguan;通州北关
+Beiyunhexi;北运河西
+Beiyunhedong;北运河东
+Haojiafu;郝家府
+Dongxiayuan;东夏园
+Lucheng;潞城
+#
+:Line 7;7号线:#FFC56E
+Beijing West railway station;北京西站
+Wanzi;湾子
+Daguanying;达官营
+Guang'anmennei;广安门内
+Caishikou;菜市口
+Hufangqiao;虎坊桥
+Zhushikou;珠市口
+Qiaowan;桥湾
+Ciqikou;磁器口
+Guangqumennei;广渠门内
+Guangqumenwai;广渠门外
+Shuangjing;双井
+Jiulongshan;九龙山
+Dajiaoting;大郊亭
+Baiziwan;百子湾
+Huagong;化工
+Nanlouzizhuang;南楼梓庄
+Happy Valley;欢乐谷景区
+Fatou;垡头
+Shuanghe;双合
+Jiaohuachang;焦化厂
+Huangchang;黄厂
+Langxinzhuang;郎辛庄
+Heizhuanghu;黑庄户
+Wanshengxi;万盛西
+Wanshengdong;万盛东
+Qunfang;群芳
+Gaoloujin;高楼金
+Huazhuang;花庄
+Universal Resort;环球度假区
+#
+:Line 8;8号线:#009B77
+Zhuxinzhuang;朱辛庄
+Yuzhi Lu;育知路
+Pingxifu;平西府
+Huilongguan Dongdajie;回龙观东大街
+Huoying;霍营
+Yuxin;育新
+Xixiaokou;西小口
+Yongtaizhuang;永泰庄
+Lincuiqiao;林萃桥
+Forest Park South Gate;森林公园南门
+Olympic Park;奥林匹克公园
+Olympic Sports Center;奥体中心
+Beitucheng;北土城
+Anhua Qiao;安华桥
+Andeli Beijie;安德里北街
+Gulou Dajie;鼓楼大街
+Shichahai;什刹海
+Nanluogu Xiang;南锣鼓巷
+National Art Museum;中国美术馆
+Jinyu Hutong;金鱼胡同
+Wangfujing;王府井
+Qianmen;前门
+Zhushikou;珠市口
+Tianqiao;天桥
+Yongdingmenwai;永定门外
+Muxiyuan;木樨园
+Haihutun;海户屯
+Dahongmen;大红门
+Dahongmennan;大红门南
+Heyi;和义
+Donggaodi;东高地
+Huojian Wanyuan;火箭万源
+Wufutang;五福堂
+Demao;德茂
+Yinghai;瀛海
+#
+:Line 9;9号线:#97D700
+National Library;国家图书馆
+Baishiqiaonan;白石桥南
+Baiduizi;白堆子
+Military Museum;军事博物馆
+Beijing West railway station;北京西站
+Liuliqiaodong;六里桥东
+Liuliqiao;六里桥
+Qilizhuang;七里庄
+Fengtai Dongdajie;丰台东大街
+Fengtai Nanlu;丰台南路
+Keyi Lu;科怡路
+Fengtai Science Park;丰台科技园
+Guogongzhuang;郭公庄
+#
+:Line S1;S1线 门头沟线:#A45A2A
+Shichang;石厂
+Xiaoyuan;小园
+Liyuanzhuang;栗园庄
+Shang'an;上岸
+Qiaohuying;桥户营
+Sidaoqiao;四道桥
+Jin'anqiao;金安桥
+Pingguoyuan;苹果园
+#
+:Xijiao Line;西郊线:#D22630
+Bagou;巴沟
+Summer Palace West Gate;颐和园西门
+Chapeng;茶棚
+Wan'an;万安
+Botanical Garden;植物园
+Fragrant Hills;香山
+#
+:Yanfang Line;燕房线:#D86018
+Yancundong;阎村东
+Zicaowu;紫草坞
+Yancun;阎村
+Xingcheng;星城
+Dashihedong;大石河东
+Magezhuang;马各庄
+Raolefu;饶乐府
+Fangshan Chengguan;房山城关
+Yanshan;燕山
+#
+:Yizhuang Line;亦庄线:#D0006F
+Songjiazhuang;宋家庄
+Xiaocun;肖村
+Xiaohongmen;小红门
+Jiugong;旧宫
+Yizhuangqiao;亦庄桥
+Yizhuang Culture Park;亦庄文化园
+Wanyuan Jie;万源街
+Rongjing Dongjie;荣京东街
+Rongchang Dongjie;荣昌东街
+Tongji Nanlu;同济南路
+Jinghai Lu;经海路
+Ciqunan;次渠南
+Ciqu;次渠
+Yizhuang railway station;亦庄火车站
+#
+:Yizhuang T1 Line;亦庄T1线:#D22630
+Quzhuang;屈庄
+Rongxing Jie;融兴街
+Rhihezhuang;瑞合庄
+Taiheqiaobei;太和桥北
+Sihaizhuang;四海庄
+Jiuhaocun;九号村
+Taihe Lu;泰河路
+Lujuandong;鹿圈东
+Yizhuang Tongren;亦庄同仁
+Rongchang Dongjie;荣昌东街
+Beijing Etrong International Exhibition & Convention Center;亦创会展中心
+Jinghai Yilu;经海一路
+Dinghaiyuanxi;定海园西
+Dinghaiyuan;定海园

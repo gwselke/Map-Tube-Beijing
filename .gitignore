@@ -23,4 +23,5 @@ nytprof.out
 /pm_to_blib
 /*.zip
 /*.tar.gz
+/extras/scan*.pl
 

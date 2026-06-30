@@ -16,7 +16,7 @@ use version 0.77 ( );
 use strict;
 use warnings;
 
-our $VERSION = version->declare('v0.12.8');
+our $VERSION = version->declare('v0.12.9');
 
 =encoding utf8
 
@@ -34,7 +34,7 @@ my %nametypes = map { $_ => 1 } qw(alt); # The permissible alternative nametypes
 
 has xml      => ( is  => 'ro', lazy => 1, default => sub { return dist_file('Map-Tube-Beijing', 'beijing-map.xml') } );
 has nametype => ( is  => 'ro', default => '',
-				  isa => sub { die __PACKAGE__ . ": ERROR: Invalid nametype for constructor: '$_[0]'" unless ( ( $_[0] eq '') || exists($nametypes{ $_[0] } ) ) },
+                  isa => sub { die __PACKAGE__ . ": ERROR: Invalid nametype for constructor: '$_[0]'" unless ( ( $_[0] eq '') || exists($nametypes{ $_[0] } ) ) },
                 );
 
 with 'Map::Tube';
@@ -48,11 +48,11 @@ sub _relocate_alternatives {
   my( $branch, $suffix ) = @_;
   for my $key( keys %{ $branch } ) {
     if ( ref( $branch->{$key} ) eq 'HASH' ) {
-	  $branch->{$key} = _relocate_alternatives( $branch->{$key}, $suffix );
+      $branch->{$key} = _relocate_alternatives( $branch->{$key}, $suffix );
     } elsif ( ( ref( $branch->{$key} ) eq '' ) && ( $key eq ( 'name' . $suffix ) ) ) {
       $branch->{'name'} = $branch->{ 'name' . $suffix };
     } elsif ( ref( $branch->{$key} ) eq 'ARRAY' ) {
-	  $branch->{$key} = [ map { _relocate_alternatives( $_, $suffix ) } @{ $branch->{$key} } ];
+      $branch->{$key} = [ map { _relocate_alternatives( $_, $suffix ) } @{ $branch->{$key} } ];
     }
   }
   return $branch;
@@ -62,26 +62,26 @@ sub _remove_alternatives {
   my($branch) = @_;
   for my $key( keys %{ $branch } ) {
     if ( ref( $branch->{$key} ) eq 'HASH' ) {
-	  $branch->{$key} = _remove_alternatives( $branch->{$key} );
-	} elsif ( ( ref( $branch->{$key} ) eq '' ) && ( $key eq 'name' ) ) {
-	  for my $suffix ( keys(%nametypes) ) {
-		delete $branch->{ $key . '_' . $suffix };
-	  }
+      $branch->{$key} = _remove_alternatives( $branch->{$key} );
+    } elsif ( ( ref( $branch->{$key} ) eq '' ) && ( $key eq 'name' ) ) {
+      for my $suffix ( keys(%nametypes) ) {
+        delete $branch->{ $key . '_' . $suffix };
+      }
     } elsif ( ref( $branch->{$key} ) eq 'ARRAY' ) {
-	  $branch->{$key} = [ map { _remove_alternatives($_) } @{ $branch->{$key} } ];
-	}
+      $branch->{$key} = [ map { _remove_alternatives($_) } @{ $branch->{$key} } ];
+    }
   }
   return $branch;
 }
 
 =head1 SYNOPSIS
 
-    use Map::Tube::Beijing;
-	my $tube = Map::Tube::Beijing->new( nametype => 'alt' );
+  use Map::Tube::Beijing;
+  my $tube = Map::Tube::Beijing->new( nametype => 'alt' );
 
-	my $route = $tube->get_shortest_route('Yonghegong Lama Temple', 'Chongwenmen')->preferred( );
+  my $route = $tube->get_shortest_route('Yonghegong Lama Temple', 'Chongwenmen')->preferred( );
 
-    print "Route: $route\n";
+  print "Route: $route\n";
 
 =head1 DESCRIPTION
 
@@ -93,20 +93,18 @@ L<Map::Tube>.
 
 =head2 CONSTRUCTOR
 
-    use Map::Tube::Beijing;
-	my $tube_chin = Map::Tube::Beijing->new( );
-    my $tube_pinyin = Map::Tube::Beijing->new( nametype => 'alt' );
+  use Map::Tube::Beijing;
+  my $tube_chin = Map::Tube::Beijing->new( );
+  my $tube_pinyin = Map::Tube::Beijing->new( nametype => 'alt' );
 
-This will read the tube information from the shared file F<beijing-map.xml>,
-which is part of the distribution. Without argument, full Chinese characters
-(simplified) will be used. With the value C<'alt>' for C<nametype>, pinyin
-transliteration into Western characters will be used. Other values will throw
-an error.
+This will read the tube information from the shared file F<beijing-map.xml>, which is part of the
+distribution. Without argument, pinyin transliteration into Western characters will be used.
+With the value C<'alt>' for C<nametype>, full Chinese characters (simplified) will be used.
+Other values will throw an error.
 
 =head2 nametype( )
 
 This yields the nametype that was specified with the constructor call, or '' if none.
-
 
 =head2 xml( )
 
@@ -120,7 +118,7 @@ The data format for Map::Tube instances is described in the documentation for L<
 The Beijing map, however, comes either with station and line names in the original Chinese
 writing or in pinyin, i.e., in Latin alphabet letters that are a rough representation of
 the pronunciation. To this end, all tags that have a C<name> attribute containing the name
-in Chinese script also have a C<name_alt> attribute with the pinyin writing. When reading the
+in pinyin writing also have a C<name_alt> attribute in Chinese script. When reading the
 map data and no C<nametype> is given, all the C<name_alt> attributes are deleted, so that
 the L<Map::Tube> software sees only a standard data structure. However, if C<nametype=alt>
 was specified when instantiating L<Map::Data::Beijing>, the C<name_alt> attributes will be
@@ -143,6 +141,18 @@ Please report any bugs or feature requests through the web interface at
 L<https://github.com/gwselke/Map-Tube-Beijing/issues>. I will be
 notified and then you'll automatically be notified of progress on your
 bug when (and if) I make changes.
+
+The handling of alternate names should probably be extracted into a Role of its own.
+
+=head1 CONTRIBUTING
+
+The Perl code as such is fairly trivial (which does not imply free of bugs), so there
+is probably little opportunity to contribute interesting things. However, the tube lines
+and stations will probably evolve. I would be grateful to be informed about any such changes
+(or, indeed, of errors of mine). The best way to contribute is to create an issue and to
+list any updated line and station information in plain UTF-8 text, or to attach this
+information in a plain text file. Do not change the XML file, since this is mechanically
+generated from a different, internal file format.
 
 =head1 AUTHOR
 

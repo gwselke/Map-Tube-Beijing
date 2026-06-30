@@ -1,5 +1,10 @@
 Revision history for Perl extension Map::Tube::Beijing.
 
+0.12.9 ***Not yet released***
+  - Fixed miostakes in documentation.
+  - Switched README to markdown.
+  - Added guidelines on contributing.
+
 0.12.8 2026-06-26
   - Switched to Github as code repository and issue handler.
   - Improvements to Makefile.PL
